@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IT Roadmap: From Zero to Pro | APU GOSWAMI</title>
+<meta name="description" content="An interactive IT career roadmap from absolute beginner to expert: hardware, operating systems, networking, security, cloud, programming and DevOps. By APU GOSWAMI.">
+<style>
+:root{--bg:#f4f5fb;--panel:#fff;--ink:#151a33;--mute:#5d6385;--line:#d9dcef;--acc:#4338ca;--accInk:#fff;--done:#0f8a5f;
+--HW:#b45309;--OS:#0369a1;--NET:#4338ca;--SEC:#be123c;--CLOUD:#0e7490;--DEV:#7e22ce;--DB:#4d7c0f;--OPS:#a16207;--SUP:#475569}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1124;--panel:#171b38;--ink:#e8eaff;--mute:#9aa0c8;--line:#2b3160;--acc:#9aa5ff;--accInk:#0e1124;--done:#4fd9a2;
+--HW:#f0a45a;--OS:#5cb8e8;--NET:#9aa5ff;--SEC:#f27a98;--CLOUD:#52d0e8;--DEV:#c995f5;--DB:#a5d85c;--OPS:#e8c25a;--SUP:#a9b4c8}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Roboto,Arial,sans-serif;line-height:1.55}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+.hero{background:var(--panel);border-bottom:1px solid var(--line);padding:28px 0}
+.hero .wrap{display:grid;grid-template-columns:110px 1fr;gap:22px;align-items:center}
+.av{width:110px;height:110px;border-radius:50%;object-fit:cover;object-position:top;border:4px solid var(--acc);background:var(--line)}
+h1{font-size:clamp(26px,5vw,44px);line-height:1.1;margin:0 0 6px;letter-spacing:-.02em}
+.mute{color:var(--mute)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.links a{text-decoration:none;border:1px solid var(--acc);color:var(--acc);padding:5px 13px;border-radius:999px;font-weight:600;font-size:14px}
+.dash{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 0}
+.dash .wrap{display:grid;gap:10px}
+.rank{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;align-items:baseline}
+.rank b{font-size:20px}
+.bar{height:12px;background:var(--line);border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--done);transition:width .35s}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:4px 12px;cursor:pointer;font-size:14px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+input[type=search]{border:1px solid var(--line);background:var(--panel);border-radius:6px;padding:6px 10px;min-width:180px}
+.steps{display:flex;gap:6px;overflow-x:auto;padding:14px 0 4px}
+.steps a{flex:1 0 auto;text-decoration:none;text-align:center;padding:6px 14px;border:1px solid var(--line);background:var(--panel);border-radius:6px;font-size:14px;font-weight:600}
+.steps a.full{background:var(--done);border-color:var(--done);color:var(--accInk)}
+.lv{background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--acc);border-radius:8px;margin:16px 0;padding:18px;scroll-margin-top:150px}
+.lv.full{border-left-color:var(--done)}
+.lv header{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;align-items:baseline}
+.lv h2{margin:0;font-size:22px}
+.cnt{font-weight:600;color:var(--mute)}
+.lv.full .cnt{color:var(--done)}
+ul.t{list-style:none;padding:0;margin:12px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px}
+ul.t li{display:flex;gap:10px;align-items:flex-start;padding:9px 11px;border:1px solid var(--line);border-radius:6px;cursor:pointer}
+ul.t li.on{background:color-mix(in srgb,var(--done) 14%,var(--panel));border-color:var(--done)}
+ul.t li.on .tx{text-decoration:line-through;text-decoration-thickness:1px;opacity:.75}
+.tag{flex:none;font-size:12px;font-weight:700;color:#fff;border-radius:4px;padding:1px 7px;margin-top:2px}
+.tag[data-k=HW]{background:var(--HW)}.tag[data-k=OS]{background:var(--OS)}.tag[data-k=NET]{background:var(--NET);color:var(--accInk)}.tag[data-k=SEC]{background:var(--SEC)}
+.tag[data-k=CLOUD]{background:var(--CLOUD)}.tag[data-k=DEV]{background:var(--DEV)}.tag[data-k=DB]{background:var(--DB)}.tag[data-k=OPS]{background:var(--OPS)}.tag[data-k=SUP]{background:var(--SUP)}
+.meta{display:grid;gap:4px;font-size:15px}
+.meta b{color:var(--acc)}
+footer{padding:30px 0 50px;text-align:center}
+.reset{border:1px solid var(--line);background:transparent;border-radius:6px;padding:6px 14px;cursor:pointer}
+@media(max-width:560px){.hero .wrap{grid-template-columns:1fr}.av{width:90px;height:90px}}
+</style>
+</head>
+<body>
+
+<section class="hero"><div class="wrap">
+  <img class="av" id="photo" alt="Portrait of APU GOSWAMI">
+  <div>
+    <h1>IT Roadmap: From Zero to Pro</h1>
+    <p class="mute" id="sub"></p>
+    <div class="links" id="links"></div>
+  </div>
+</div></section>
+
+<section class="dash"><div class="wrap">
+  <div class="rank"><b id="rank"></b><span class="mute" id="pct"></span></div>
+  <div class="bar"><i id="fill"></i></div>
+  <div class="tools">
+    <input type="search" id="q" placeholder="Search topics" aria-label="Search topics">
+    <span id="chips" style="display:contents"></span>
+  </div>
+</div></section>
+
+<main class="wrap">
+  <nav class="steps" id="steps" aria-label="Levels"></nav>
+  <div id="levels"></div>
+  <footer>
+    <p class="mute">Click a topic to mark it done. Your progress is saved in this browser.</p>
+    <button class="reset" id="reset">Reset progress</button>
+  </footer>
+</main>
+
+<script>
+/* ===== EDIT YOUR DETAILS HERE ===== */
+const ME = {
+  name: "APU GOSWAMI",
+  line: "Junior IT Executive at Sundarban Courier Service (Pvt.) Ltd. | CSE 2026, Uttara University | Aspiring Network Engineer",
+  photo: "photo.jpg",
+  links: [["LinkedIn","https://www.linkedin.com/in/apu-goswami-it/"],["GitHub","https://github.com/gosw866"],["Email","mailto:apug6546@gmail.com"]]
+};
+
+/* ===== EDIT THE ROADMAP HERE =====
+   Topic format: "TRACK|text"  Tracks: HW OS NET SEC CLOUD DEV DB OPS SUP */
+const TRACKS = {HW:"Hardware",OS:"Operating systems",NET:"Networking",SEC:"Security",CLOUD:"Cloud",DEV:"Programming",DB:"Databases",OPS:"DevOps",SUP:"IT support"};
+const LEVELS = [
+ {n:0,t:"Foundation",d:"Understand how computers and the internet work.",
+  topics:["HW|CPU, RAM, storage, motherboard and power supply","HW|Binary, hexadecimal and how data is stored","NET|How the internet works: ISP, web server, browser","OS|Windows basics: files, settings, Control Panel","SUP|Office tools, email and professional communication","SEC|Safe browsing, strong passwords, spotting phishing","DEV|Logical thinking: algorithms and flowcharts","SUP|Reading English tech documentation"],
+  cert:"None needed yet", proj:"Open a PC, name every part, and write what each part does."},
+ {n:1,t:"IT Support Technician",d:"Fix real problems for real users.",
+  topics:["HW|Assemble a PC and replace parts","HW|Printers, scanners, projectors and peripherals","OS|Install and configure Windows and drivers","OS|Linux basics: terminal, files, permissions","NET|IP address, subnet mask, gateway, DHCP, DNS","NET|Crimping RJ45 cables and testing with a cable tester","SUP|Ticketing, SLA and basic ITIL","SEC|Antivirus, updates and backup basics"],
+  cert:"CompTIA A+", proj:"Build a troubleshooting checklist for the 10 most common office IT problems."},
+ {n:2,t:"Networking and Systems",d:"Build and manage small to medium networks.",
+  topics:["NET|OSI and TCP/IP models","NET|Subnetting and VLSM","NET|Switching: VLAN, trunking, STP, EtherChannel","NET|Routing: static, RIP, OSPF","NET|Cisco IOS CLI and Packet Tracer labs","NET|Wi-Fi design, WPA3 and access points","OS|Windows Server: Active Directory, DNS, DHCP, Group Policy","OS|Linux admin: users, services, cron, SSH","DEV|Python and Bash scripting basics","DB|SQL basics: SELECT, JOIN, INSERT"],
+  cert:"Cisco CCNA", proj:"Design a 3-branch company network in Packet Tracer with VLANs, OSPF and DHCP."},
+ {n:3,t:"Security and Infrastructure",d:"Protect the network and keep services running.",
+  topics:["SEC|Firewalls, ACLs and NAT","SEC|VPN: IPsec and SSL","SEC|IDS/IPS, SIEM and log analysis","SEC|Hardening Windows and Linux servers","SEC|PKI, TLS and certificates","SEC|Vulnerability scanning with Nmap and OpenVAS","OS|Virtualization: VMware, Hyper-V, Proxmox","OPS|Monitoring: SNMP, Zabbix, Grafana","SUP|Backup strategy (3-2-1) and disaster recovery","NET|Network documentation and change management"],
+  cert:"CompTIA Security+, CCNP Security or Fortinet NSE", proj:"Secure a small office: segment VLANs, add a firewall, VPN, central logging and backups."},
+ {n:4,t:"Cloud and Automation",d:"Scale up with cloud and code.",
+  topics:["CLOUD|AWS or Azure fundamentals","CLOUD|Cloud networking: VPC, subnets, security groups","OPS|Git and GitHub workflows","OPS|Docker containers","OPS|CI/CD pipelines","OPS|Infrastructure as Code: Terraform and Ansible","DEV|Network automation with Python, Netmiko and APIs","DB|Database administration, replication and backup","OPS|Kubernetes basics","SEC|Cloud security and IAM"],
+  cert:"AWS Solutions Architect Associate, CKA", proj:"Automate backups of router configs with Python and push them to GitHub."},
+ {n:5,t:"Expert and Architect",d:"Design large, resilient and secure systems.",
+  topics:["NET|BGP, MPLS and SD-WAN","NET|Data center design: spine-leaf, VXLAN","SEC|Zero Trust architecture","SEC|Incident response and digital forensics","SEC|Risk management and compliance (ISO 27001)","CLOUD|Multi-cloud and hybrid architecture","OPS|Site reliability engineering (SRE)","SUP|Leadership, budgeting and vendor management","NET|High availability and capacity planning"],
+  cert:"CCIE, CISSP, AWS Professional", proj:"Write a full network and security design document for a 500-employee company."}
+];
+const RANKS = ["Newcomer","Support Technician","Network Associate","Security Engineer","Cloud and Automation Engineer","Principal Architect"];
+
+/* ===== APP CODE ===== */
+const $ = id => document.getElementById(id);
+let done = new Set(), filter = "ALL", query = "";
+try { done = new Set(JSON.parse(localStorage.getItem("itRoadmapDone") || "[]")); } catch(e){}
+const save = () => { try { localStorage.setItem("itRoadmapDone", JSON.stringify([...done])); } catch(e){} };
+
+$("photo").onerror = function(){ this.style.display = "none"; };
+$("photo").src = ME.photo;
+$("sub").textContent = ME.name + ". " + ME.line;
+$("links").innerHTML = ME.links.map(l=>'<a href="'+l[1]+'" target="_blank" rel="noopener">'+l[0]+'</a>').join("");
+
+const chips = [["ALL","All tracks"]].concat(Object.entries(TRACKS));
+$("chips").innerHTML = chips.map(c=>'<button class="chip" data-k="'+c[0]+'" aria-pressed="'+(c[0]==="ALL")+'">'+c[1]+'</button>').join("");
+$("chips").onclick = e => { const b = e.target.closest(".chip"); if(!b) return; filter = b.dataset.k;
+  document.querySelectorAll(".chip").forEach(x=>x.setAttribute("aria-pressed", x===b)); render(); };
+$("q").oninput = e => { query = e.target.value.toLowerCase(); render(); };
+$("reset").onclick = () => { if(done.size && !confirm("Clear all progress?")) return; done.clear(); save(); render(); };
+
+function render(){
+  let total = 0, got = 0, fullCount = 0, html = "", steps = "";
+  LEVELS.forEach(L=>{
+    const ids = L.topics.map((_,i)=>L.n+"-"+i), c = ids.filter(i=>done.has(i)).length, full = c===ids.length;
+    total += ids.length; got += c; if(full) fullCount++;
+    steps += '<a href="#lv'+L.n+'" class="'+(full?"full":"")+'">Level '+L.n+'</a>';
+    const items = L.topics.map((s,i)=>{
+      const [k,tx] = s.split("|"), id = L.n+"-"+i;
+      if((filter!=="ALL" && k!==filter) || (query && !tx.toLowerCase().includes(query))) return "";
+      return '<li role="checkbox" tabindex="0" aria-checked="'+done.has(id)+'" class="'+(done.has(id)?"on":"")+'" data-id="'+id+'"><span class="tag" data-k="'+k+'">'+k+'</span><span class="tx">'+tx+'</span></li>';
+    }).join("");
+    html += '<section class="lv'+(full?" full":"")+'" id="lv'+L.n+'"><header><h2>Level '+L.n+': '+L.t+'</h2><span class="cnt">'+c+' / '+ids.length+(full?" complete":"")+'</span></header>'
+      +'<p class="mute">'+L.d+'</p><ul class="t">'+(items||'<li style="cursor:default">No topics match your filter.</li>')+'</ul>'
+      +'<div class="meta"><span><b>Target certification:</b> '+L.cert+'</span><span><b>Practice project:</b> '+L.proj+'</span></div></section>';
+  });
+  $("levels").innerHTML = html; $("steps").innerHTML = steps;
+  const pct = Math.round(got/total*100);
+  $("fill").style.width = pct+"%"; $("pct").textContent = pct+"% complete ("+got+" of "+total+" topics)";
+  $("rank").textContent = "Current rank: " + RANKS[Math.min(fullCount, RANKS.length-1)];
+}
+function toggle(li){ const id = li.dataset.id; done.has(id) ? done.delete(id) : done.add(id); save(); render(); const n = document.querySelector('[data-id="'+id+'"]'); if(n) n.focus(); }
+$("levels").onclick = e => { const li = e.target.closest("li[data-id]"); if(li) toggle(li); };
+$("levels").onkeydown = e => { if((e.key==="Enter"||e.key===" ") && e.target.dataset.id){ e.preventDefault(); toggle(e.target); } };
+render();
+</script>
+</body>
+</html>
